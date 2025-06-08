@@ -1,1 +1,1 @@
-Welcome to the WS8 wiki!
+Welcome to the WS8 wiki
