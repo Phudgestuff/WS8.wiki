@@ -1,12 +1,12 @@
-# Requirements
-## Game version
+
+# Game version
 This server runs on Minecraft version <u>__1.21.1__</u>.
-## Mods
-### Required mods
+# Mods
+## Required mods
 The mods that are required in order to join the server are:
 - Create
 - EasyVillagers
-### Recommended mods
+## Recommended mods
 The recommended mods (expect other players to be using these) are:
 - Xaero's world map
 - Xaero's minimap
